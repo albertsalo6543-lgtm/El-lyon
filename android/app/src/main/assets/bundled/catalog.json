@@ -1,0 +1,16 @@
+[
+  {
+    "id": 2,
+    "code": "BIBLIA-KO",
+    "name": "성경 · 한국어",
+    "abbreviation": "KO",
+    "version": 5,
+    "publishedAt": "2026-12-11T14:12:25.483365Z",
+    "hasOriginalText": true,
+    "originalLanguage": "grc",
+    "autoDownload": true,
+    "language": "ko",
+    "checksum": "9669f781b514ec116b456c1fa17bf8c69c3a8e90b7911d6cc54a3cc22e43af07",
+    "size": 795827
+  }
+]

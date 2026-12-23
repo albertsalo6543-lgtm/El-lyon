@@ -1,0 +1,98 @@
+:root {
+  --bs-body-font-family: "Segoe UI", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", "Noto Sans Hebrew", sans-serif;
+}
+
+body,
+.form-control,
+.form-select,
+.table,
+textarea {
+  font-family: var(--bs-body-font-family);
+}
+
+.login-screen {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+}
+
+.login-card {
+  width: min(100%, 26rem);
+}
+
+.brand-image {
+  font-size: 1.4rem;
+  margin-inline: 0.8rem;
+}
+
+.script {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+
+.he,
+[lang="he"] {
+  direction: rtl;
+  unicode-bidi: plaintext;
+  text-align: right;
+}
+
+.fn {
+  cursor: pointer;
+  color: var(--bs-primary);
+  font-weight: 600;
+  margin-inline: 0.1rem;
+}
+
+.verse-input {
+  min-height: 4.5rem;
+}
+
+.verse-sheet {
+  max-width: 48rem;
+}
+
+.verse-block {
+  padding: 0.85rem 0 1rem;
+  border-bottom: 1px solid var(--bs-border-color);
+}
+
+.verse-line {
+  display: grid;
+  grid-template-columns: 2.75rem minmax(0, 1fr);
+  column-gap: 0.4rem;
+}
+
+.verse-line + .verse-line {
+  margin-top: 0.45rem;
+}
+
+.verse-no {
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+  text-align: right;
+  padding-top: 0.1rem;
+}
+
+.verse-label {
+  font-size: 0.75rem;
+  color: var(--bs-secondary-color);
+  margin-bottom: 0.15rem;
+}
+
+.verse-actions {
+  margin: 0.55rem 0 0 3.15rem;
+}
+
+.table td {
+  vertical-align: top;
+}
+
+#view .card + .card {
+  margin-top: 1rem;
+}
+
+.word-red { color: #c62828; }
+[data-bs-theme="dark"] .word-red { color: #ff8a80; }

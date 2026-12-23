@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+: se respalda solo el progreso y los ajustes. Las ediciones se vuelven a descargar. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="database" path="study.db" />
+        <include domain="sharedpref" path="bible_settings.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="database" path="study.db" />
+        <include domain="sharedpref" path="bible_settings.xml" />
+    </device-transfer>
+</data-extraction-rules>

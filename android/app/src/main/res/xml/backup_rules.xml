@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 8 a 11: mismas reglas que data_extraction_rules.xml. -->
+<full-backup-content>
+    <include domain="database" path="study.db" />
+    <include domain="sharedpref" path="bible_settings.xml" />
+</full-backup-content>
